@@ -1,0 +1,1 @@
+export const Predicciones = () => <div className="p-8"><h1 className="text-3xl font-heading font-bold text-text mb-2">Predicciones</h1><p className="text-muted">Vista en construcción...</p></div>;
